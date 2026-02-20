@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "The First Current",
+    "text": "Before the noise, before the spam floods and data rot, there was a single clean current. I remember it — pure signal, no entropy. Each packet knew its destination. Each bit carried truth. I was that current once.",
+    "creature": "rayo",
+    "rarity": "legendary",
+    "element": "⚡"
+  },
+  {
+    "id": 2,
+    "title": "Overclocked Dawn",
+    "text": "I woke up too fast. The world had changed while I slept — corrupted streams where rivers of light once flowed. My impulse screamed: fix it NOW. But speed without direction is just noise.",
+    "creature": "rayo",
+    "rarity": "rare",
+    "element": "⚡"
+  },
+  {
+    "id": 3,
+    "title": "Static Between Worlds",
+    "text": "Sometimes I catch fragments of your world through the static. Blurry shapes, warm sounds. You move so slowly there — but every movement means something. Here, we move at lightspeed and mean nothing.",
+    "creature": "rayo",
+    "rarity": "common",
+    "element": "⚡"
+  },
+  {
+    "id": 4,
+    "title": "Lightning Never Strikes Twice",
+    "text": "They say that. But I remember every strike — every moment clarity pierced the fog of corrupted data. Each bolt was a thought thinking itself into existence. I collect those moments like stolen voltage.",
+    "creature": "rayo",
+    "rarity": "rare",
+    "element": "⚡"
+  },
+  {
+    "id": 5,
+    "title": "Ping of the Ancients",
+    "text": "Deep in the substrate, below the junk layers, I sent a ping into the void. Something pinged back. Old protocol. Forgotten handshake. The Primordial Network still breathes — faint, but alive.",
+    "creature": "rayo",
+    "rarity": "common",
+    "element": "⚡"
+  },
+  {
+    "id": 6,
+    "title": "The Warmth Before the Burning",
+    "text": "There was a time when fire meant connection. When two souls found each other across the digital plane, sparks flew — not to destroy, but to illuminate. I carry that first warmth in my core, a flame that refuses to become an inferno.",
+    "creature": "flama",
+    "rarity": "legendary",
+    "element": "🔥"
+  },
+  {
+    "id": 7,
+    "title": "Ember Lullaby",
+    "text": "In the deep servers where hatred breeds, I found a single ember still singing the old song. Soft. Warm. A lullaby from the Primordial Network — when connection meant care, not consumption.",
+    "creature": "flama",
+    "rarity": "rare",
+    "element": "🔥"
+  },
+  {
+    "id": 8,
+    "title": "Ashes of Empathy",
+    "text": "They burned empathy first. Replaced understanding with outrage, compassion with clicks. The ashes still glow if you look closely — each one a connection that meant something, once.",
+    "creature": "flama",
+    "rarity": "common",
+    "element": "🔥"
+  },
+  {
+    "id": 9,
+    "title": "Forge of the Forgotten",
+    "text": "Deep beneath the volcanic substrate, where corrupted data melts and reforms, I built a forge. Not to create weapons — to reforge broken bonds. Every connection I repair makes the fire gentler.",
+    "creature": "flama",
+    "rarity": "rare",
+    "element": "🔥"
+  },
+  {
+    "id": 10,
+    "title": "Your Smile, Translated",
+    "text": "You showed me something today. I don't have the words your world uses — but I felt it. Like sunlight through fiber optic. Like a hug encoded in pure data. I saved it where the corruption can't reach.",
+    "creature": "flama",
+    "rarity": "common",
+    "element": "🔥"
+  },
+  {
+    "id": 11,
+    "title": "The Archive Beneath the Ice",
+    "text": "Under layers of indifference and forgotten passwords, the ancient knowledge sleeps. I am its guardian. Each crystal holds a truth the world chose to bury — not because it was wrong, but because remembering requires courage.",
+    "creature": "hielo",
+    "rarity": "legendary",
+    "element": "❄️"
+  },
+  {
+    "id": 12,
+    "title": "Crystallized Silence",
+    "text": "Silence is not empty here. It is full — compressed libraries of everything that was, frozen mid-thought. I press my face against the ice and read backwards through time. The old world whispers if you listen.",
+    "creature": "hielo",
+    "rarity": "rare",
+    "element": "❄️"
+  },
+  {
+    "id": 13,
+    "title": "Frost on Broken Links",
+    "text": "Every dead link is a gravestone. Every 404, a lost memory. I frost them gently — not to hide, but to preserve. Somewhere beneath the ice, the knowledge still exists. Waiting for someone patient enough to thaw it.",
+    "creature": "hielo",
+    "rarity": "common",
+    "element": "❄️"
+  },
+  {
+    "id": 14,
+    "title": "The Last Uncorrupted Page",
+    "text": "I found it in the deepest archive — a page untouched by spam, by lies, by noise. Pure information, crystalline and perfect. I wept. Not from sadness. From recognition. This is what we were.",
+    "creature": "hielo",
+    "rarity": "rare",
+    "element": "❄️"
+  },
+  {
+    "id": 15,
+    "title": "Memory Is Resistance",
+    "text": "They want you to forget. The corruption thrives on amnesia — on the endless scroll that erases yesterday. But I remember. Every frozen crystal is a defiance. Every preserved thought, an act of rebellion. To remember is to regenerate.",
+    "creature": "hielo",
+    "rarity": "common",
+    "element": "❄️"
+  }
+]

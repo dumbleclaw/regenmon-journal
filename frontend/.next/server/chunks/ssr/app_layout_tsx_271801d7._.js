@@ -1,0 +1,3 @@
+module.exports=[33290,a=>{"use strict";var b=a.i(81332);function c({children:a}){return(0,b.jsx)("html",{lang:"en",children:(0,b.jsx)("body",{className:"min-h-screen",children:a})})}a.s(["default",()=>c,"metadata",0,{title:"Regenmon Journal — Memory Grimoire",description:"Mint memories from the Primordial Network. A cypherpunk memory journal."}])}];
+
+//# sourceMappingURL=app_layout_tsx_271801d7._.js.map
